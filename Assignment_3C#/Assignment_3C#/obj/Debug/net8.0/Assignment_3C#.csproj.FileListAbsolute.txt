@@ -1,0 +1,14 @@
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\bin\Debug\net8.0\Assignment_3C#.exe
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\bin\Debug\net8.0\Assignment_3C#.deps.json
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\bin\Debug\net8.0\Assignment_3C#.runtimeconfig.json
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\bin\Debug\net8.0\Assignment_3C#.dll
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\bin\Debug\net8.0\Assignment_3C#.pdb
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.AssemblyInfoInputs.cache
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.AssemblyInfo.cs
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.csproj.CoreCompileInputs.cache
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.dll
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\refint\Assignment_3C#.dll
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.pdb
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\Assignment_3C#.genruntimeconfig.cache
+C:\Users\iRepair\source\repos\Assignment_3C#\Assignment_3C#\obj\Debug\net8.0\ref\Assignment_3C#.dll
